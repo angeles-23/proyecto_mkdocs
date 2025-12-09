@@ -1,0 +1,9 @@
+site_name: My Docs
+
+nav:
+  - Inicio: index.md
+  - Acerca de: about.md
+
+themes:
+  name:material
+  language:es
