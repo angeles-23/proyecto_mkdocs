@@ -1,9 +1,8 @@
-site_name: My Docs
+site_name: My página MkDocs
 
 nav:
   - Inicio: index.md
   - Acerca de: about.md
 
 themes:
-  name:material
-  language:es
+  name: material

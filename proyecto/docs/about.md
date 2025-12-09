@@ -1,2 +1,2 @@
-# Acerca de:
-Este es mi fichero about.md
+# Acerca de MkDocks
+Esta es la pagina about.md
